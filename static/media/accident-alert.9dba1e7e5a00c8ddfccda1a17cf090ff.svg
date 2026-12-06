@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs><radialGradient id="bg" cx="50%" cy="42%" r="75%"><stop offset="0" stop-color="#4c4c4c"/><stop offset="0.6" stop-color="#262626"/><stop offset="1" stop-color="#0f0f0f"/></radialGradient><linearGradient id="node" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c0c0c0"/><stop offset="1" stop-color="#949494"/></linearGradient><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="512" height="512" fill="url(#bg)"/><g fill="#ffffff" opacity="0.5"><circle cx="70" cy="90" r="1.5"/><circle cx="440" cy="70" r="2"/><circle cx="420" cy="440" r="1.5"/><circle cx="90" cy="420" r="2"/><circle cx="256" cy="34" r="1.2"/><circle cx="476" cy="260" r="1.2"/></g>
+  <!-- road -->
+  <path d="M40 360 H472" stroke="#595959" stroke-width="6"/>
+  <path d="M60 384 H110 M150 384 H200 M240 384 H290 M330 384 H380 M420 384 H460" stroke="#808080" stroke-width="4" stroke-linecap="round"/>
+  <!-- car side view -->
+  <g transform="translate(150 300)">
+    <path d="M-80 40 L-80 10 Q-78 -2 -64 -4 L-40 -6 L-14 -36 Q-8 -42 4 -42 L46 -42 Q58 -42 64 -32 L80 -6 L90 -4 Q100 0 100 12 L100 40 Z" fill="url(#node)" filter="url(#glow)"/>
+    <path d="M-30 -8 L-8 -34 L20 -34 L20 -8 Z M28 -34 L48 -34 Q54 -34 58 -28 L70 -8 L28 -8 Z" fill="#f3f3f3" opacity="0.85"/>
+    <circle cx="-44" cy="42" r="18" fill="#0f0f0f" stroke="#d9d9d9" stroke-width="5"/>
+    <circle cx="62" cy="42" r="18" fill="#0f0f0f" stroke="#d9d9d9" stroke-width="5"/>
+    <!-- ESP32 module -->
+    <rect x="-6" y="0" width="30" height="22" rx="3" fill="#121212" stroke="#888888" stroke-width="2"/>
+    <circle cx="9" cy="11" r="4" fill="#888888"/>
+  </g>
+  <!-- impact burst -->
+  <g transform="translate(262 300)" filter="url(#glow)">
+    <path d="M0 -40 L10 -14 L36 -24 L20 0 L40 18 L12 16 L6 42 L-4 18 L-22 30 L-14 6" fill="#909090"/>
+  </g>
+  <!-- IMU spike -->
+  <path d="M60 150 H110 L122 150 L132 96 L144 206 L156 124 L168 150 H220" fill="none" stroke="#b3b3b3" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)"/>
+  <!-- signal waves -->
+  <g fill="none" stroke="#c0c0c0" stroke-width="4" stroke-linecap="round">
+    <path d="M300 214 Q316 198 300 182" opacity="0.9"/><path d="M318 230 Q348 198 318 166" opacity="0.6"/><path d="M336 246 Q380 198 336 150" opacity="0.35"/>
+  </g>
+  <!-- phone with location pin -->
+  <g transform="translate(410 190)">
+    <rect x="-38" y="-70" width="76" height="140" rx="14" fill="#121212" stroke="#a9a9a9" stroke-width="3"/>
+    <rect x="-28" y="-54" width="56" height="18" rx="5" fill="#949494" opacity="0.9"/>
+    <rect x="-22" y="-48" width="36" height="6" rx="3" fill="#1a1a1a"/>
+    <g transform="translate(0 18)" filter="url(#glow)">
+      <path d="M0 26 C-18 4 -22 -4 -22 -14 A22 22 0 0 1 22 -14 C22 -4 18 4 0 26 Z" fill="#9a9a9a"/>
+      <circle cy="-14" r="8" fill="#ffffff"/>
+    </g>
+  </g>
+</svg>

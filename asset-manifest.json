@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/static/css/main.958a1dbf.css",
+    "main.js": "/static/js/main.ceb1dcc0.js",
+    "static/media/vijay.jpg": "/static/media/vijay.e362d64ddea0150c805e.jpg",
+    "static/media/MU.png": "/static/media/MU.a6e6fb0abad8c5eabe61.png",
+    "static/media/6379_access@kit_rgb_dt.png": "/static/media/6379_access@kit_rgb_dt.ea13d0f5fb79dc4b76de.png",
+    "static/media/Flowcate.jpg": "/static/media/Flowcate.3aadd3e32797ce977d0b.jpg",
+    "static/media/lidar-car.svg": "/static/media/lidar-car.b5d8d50ad707de94c77b5fda537b51ae.svg",
+    "static/media/KIT.webp": "/static/media/KIT.555374c4b4e2f28da886.webp",
+    "static/media/Accenture.webp": "/static/media/Accenture.ecb0107f5367eaedf074.webp",
+    "static/media/floorpilot.svg": "/static/media/floorpilot.6cd346efbdafb437933c0b3543066e2b.svg",
+    "static/media/reviewcrew.svg": "/static/media/reviewcrew.29c9875fa6a3137a471399944d2cf405.svg",
+    "static/media/scholaragent.svg": "/static/media/scholaragent.1ef032cc5649aba704595edb53532f00.svg",
+    "static/media/accident-alert.svg": "/static/media/accident-alert.9dba1e7e5a00c8ddfccda1a17cf090ff.svg",
+    "static/media/deepfake.svg": "/static/media/deepfake.9eb2e11671ba175c9518aff5620d8eaf.svg",
+    "static/media/camcussion.svg": "/static/media/camcussion.d9fe30986d4f286ab63399da63326b59.svg",
+    "index.html": "/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.958a1dbf.css",
+    "static/js/main.ceb1dcc0.js"
+  ]
+}
